@@ -4,6 +4,9 @@ const CONFIG = {
   github: {
     username: 'Its4Nik', // Your GitHub org/user name. (This is the only required config)
   },
+  seo: {
+    "cf-2fa-verify": "5xjpt6nhu9dad273"
+  },
   /**
    * If you are deploying to https://<USERNAME>.github.io/, for example your repository is at https://github.com/arifszn/arifszn.github.io, set base to '/'.
    * If you are deploying to https://<USERNAME>.github.io/<REPO_NAME>/,
